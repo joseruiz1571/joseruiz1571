@@ -12,6 +12,7 @@ The open-source stack is inventory ([mltrack](https://github.com/joseruiz1571/ml
 |---------|------------|
 | [**colophon**](https://github.com/joseruiz1571/colophon) | Signed session packet for AI agent tool use that a stranger can verify — custody is provable, judgment is not. |
 | [**mlassure**](https://github.com/joseruiz1571/mlassure) | Assesses AI systems against NIST SP 800-53 with a citation invariant: a verdict that cites evidence the run never retrieved fails the run. |
+| [**control-wording-study**](https://github.com/joseruiz1571/control-wording-study) | A measurement: reword a NIST SP 800-53 control without changing what it asks, and one in four automated verdicts changed. Frozen logs, one command to rebuild the tables, and a second assessor on the same strings. |
 | [**mltrack**](https://github.com/joseruiz1571/mltrack) | AI model inventory mapped to NIST AI RMF, ISO 42001, and SR 11-7, behind a fail-closed CI gate. |
 | [**governance-card-stack**](https://github.com/joseruiz1571/governance-card-stack) | Model, System, and Agent Cards on one OSCAL spine, so posture is data a pipeline can gate on. |
 | [**grc-pipeline-challenge**](https://github.com/joseruiz1571/grc-pipeline-challenge) | GRC Engineering Club 6-week pipeline challenge on GCP (third place): fail-closed controls and signed evidence an assessor can traverse. [Case study](https://github.com/joseruiz1571/grc-pipeline-challenge/blob/main/PORTFOLIO-CASE-STUDY.md). |
@@ -20,7 +21,7 @@ The open-source stack is inventory ([mltrack](https://github.com/joseruiz1571/ml
 
 | Project | What I contributed |
 |---------|--------------------|
-| [**claude-grc-engineering**](https://github.com/GRCEngClub/claude-grc-engineering) | GRC Engineering Club framework registry. [NIST AI RMF 1.0 plugin](https://github.com/GRCEngClub/claude-grc-engineering/pull/213) merged. Open: [NIST AI 600-1 GenAI Profile](https://github.com/GRCEngClub/claude-grc-engineering/pull/218), [SCF API canonical-host cleanup](https://github.com/GRCEngClub/claude-grc-engineering/pull/219), [gcp-inspector v1 finding fixtures](https://github.com/GRCEngClub/claude-grc-engineering/pull/233). |
+| [**claude-grc-engineering**](https://github.com/GRCEngClub/claude-grc-engineering) | GRC Engineering Club framework registry. Merged: [NIST AI RMF 1.0 plugin](https://github.com/GRCEngClub/claude-grc-engineering/pull/213), [NIST AI 600-1 GenAI Profile](https://github.com/GRCEngClub/claude-grc-engineering/pull/218), [SCF API canonical-host cleanup](https://github.com/GRCEngClub/claude-grc-engineering/pull/219), [gcp-inspector v1 finding fixtures](https://github.com/GRCEngClub/claude-grc-engineering/pull/233). |
 
 ## Writing
 
@@ -36,5 +37,5 @@ Selected:
 
 - **Substack:** [controlledvocabulary.substack.com](https://controlledvocabulary.substack.com)
 - **LinkedIn:** [linkedin.com/in/joseruiz1571](https://linkedin.com/in/joseruiz1571)
-- **GRC Engineering Club:** Vice President, Austin Chapter
+- **GRC Engineering Club:** President, Austin Chapter
 - **Location:** Austin, Texas
