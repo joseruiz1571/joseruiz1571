@@ -2,7 +2,7 @@
 
 GRC Engineer. I turn control language into gates that run and evidence a stranger can check: policy-as-code tests that fail closed, continuous control testing on live infrastructure, and signed OSCAL results mapped to SOC 2, ISO 27001, CMMC, NIST 800-53, NIST AI RMF, ISO 42001 and the EU AI Act. AI agents are my edge: what an agent was allowed to do and what it did, as evidence an auditor can verify.
 
-More than fifteen years in libraries, the last ten as a library lead at Austin Public Library, taught me to give unstructured knowledge a shape other people can query. I apply that to controls, risk and agent behavior.
+Ten years in public library leadership at Austin Public Library taught me to give unstructured knowledge a shape other people can query. I apply that to controls, risk and agent behavior.
 
 Open to GRC Engineer, GRC Analyst and AI governance roles, Austin hybrid or remote, in English and Spanish. The full portfolio is at [builtbyjrv.com](https://builtbyjrv.com).
 
